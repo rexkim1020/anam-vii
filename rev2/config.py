@@ -78,7 +78,7 @@ BURNOUT_HOLD_MS   = 200    # 위 조건이 이만큼 지속되어야 확정(디�
 
 # --- 점화 조건 (OR) : 전제(고도 >= IGNITE_ALT_GATE_M AND 기압계 정상) 만족 하에 ---
 IGNITE_AFTER_BURNOUT_MS = 1000    # 1단 burnout 후 1초
-IGNITE_AFTER_LAUNCH_MS  = 5000    # 발사 후 5초 (이탈1초 + 4초)
+IGNITE_AFTER_LAUNCH_MS  = 3000    # 발사 후 3초 (이탈1초 + 2초)
 
 # --- 낙하산 사출 조건 (OR) : ignite_t0 기준 ---
 PARA_AFTER_BURNOUT_MS = 3000      # 2단 burnout 후 3초
